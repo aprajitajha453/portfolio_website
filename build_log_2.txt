@@ -1,0 +1,42 @@
+
+> portfolio@0.0.0 build
+> vite build
+
+[36mvite v8.0.11 [32mbuilding client environment for production...[36m[39m
+[2Ktransforming...Error: Cannot apply unknown utility class `px-6`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    at onInvalidCandidate (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:21:1314)
+    at Ne (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:16:38783)
+    at E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:21:355
+    at zr (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:3:1733)
+    at I (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:3:1377)
+    at Ee (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:21:172)
+    at vn (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:38:294)
+    at async kn (E:\Madhuresh_Portfolio\portfolio\node_modules\tailwindcss\dist\lib.js:38:631)
+    at async Xr (E:\Madhuresh_Portfolio\portfolio\node_modules\@tailwindcss\node\dist\index.js:10:3415)
+    at async E (E:\Madhuresh_Portfolio\portfolio\node_modules\@tailwindcss\postcss\dist\index.js:10:3983)
+✓ 2171 modules transformed.
+[31m✗[39m Build failed in 812ms
+[31merror during build:
+[31mBuild failed with 1 error:
+
+[plugin vite:css] E:/Madhuresh_Portfolio/portfolio/src/index.css:1:0
+CssSyntaxError: [postcss] tailwindcss: E:/Madhuresh_Portfolio/portfolio/src/index.css:1:1: Cannot apply unknown utility class `px-6`. Are you using CSS modules or similar and missing `@reference`? https://tailwindcss.com/docs/functions-and-directives#reference-directive
+    at Input.error (E:\Madhuresh_Portfolio\portfolio\node_modules\postcss\lib\input.js:135:16)
+    at Root.error (E:\Madhuresh_Portfolio\portfolio\node_modules\postcss\lib\node.js:146:32)
+    at Object.Once (E:\Madhuresh_Portfolio\portfolio\node_modules\@tailwindcss\postcss\dist\index.js:10:6917)
+    at async LazyResult.runAsync (E:\Madhuresh_Portfolio\portfolio\node_modules\postcss\lib\lazy-result.js:293:11)
+    at async runPostCSS (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:21043:19)
+    at async compilePostCSS (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:21027:6)
+    at async compileCSS (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:20957:26)
+    at async TransformPluginContextImpl.handler (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:20470:47)
+    at async plugin (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/rolldown/dist/shared/bindingify-input-options-DQ2Xw70P.mjs:1172:16)
+    at async plugin.<computed> (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/rolldown/dist/shared/bindingify-input-options-DQ2Xw70P.mjs:1612:12)[31m
+    at aggregateBindingErrorsIntoJsError (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/rolldown/dist/shared/error-D4ASW9r2.mjs:48:18)
+    at unwrapBindingResult (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/rolldown/dist/shared/error-D4ASW9r2.mjs:18:128)
+    at #build (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/rolldown/dist/shared/rolldown-build-CorVA9v1.mjs:3255:34)
+    at async buildEnvironment (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:33033:64)
+    at async Object.build (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:33455:19)
+    at async Object.buildApp (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/chunks/node.js:33452:153)
+    at async CAC.<anonymous> (file:///E:/Madhuresh_Portfolio/portfolio/node_modules/vite/dist/node/cli.js:778:3) {
+  errors: [Getter/Setter]
+}[39m
